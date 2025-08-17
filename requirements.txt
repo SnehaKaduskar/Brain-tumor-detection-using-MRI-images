@@ -1,0 +1,7 @@
+pip install streamlit ultralytics opencv-python-headless pillow numpy
+streamlit
+ultralytics
+opencv-python-headless
+pillow
+numpy
+# Additional dependencies for the project
